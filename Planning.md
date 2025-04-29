@@ -13,8 +13,12 @@
 * Partie technique de l'install prête
 
 ## 20.05: Retour Clément
-Montage NIFFF à partir du 30.06 (pas du tout dispo)
+* Montage NIFFF à partir du 30.06 (pas du tout dispo)
 
-## 30.06: Mise en place à la villa
+## 28, 29.06: Montage à la ptite rochette
 
 ## 04.07: début NIFFF : tout marche tiptop
+
+
+# 2DO 
+* Bastien : demande à Alix si possible de monter 
