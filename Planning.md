@@ -12,6 +12,9 @@
 ## 23.05: Départ Clément 
 * Partie technique de l'install prête
 
+## 20.05: Retour Clément
+Montage NIFFF à partir du 30.06 (pas du tout dispo)
+
 ## 30.06: Mise en place à la villa
 
 ## 04.07: début NIFFF : tout marche tiptop
