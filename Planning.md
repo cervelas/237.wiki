@@ -12,7 +12,7 @@
 ## 23.05: Départ Clément 
 * Partie technique de l'install prête
 
-## 20.05: Retour Clément
+## 20.06: Retour Clément
 * Montage NIFFF à partir du 30.06 (pas du tout dispo)
 
 ## 28, 29.06: Montage à la ptite rochette
